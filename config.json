@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "technote-space/assign-author",
+    "synced_tag": "v1.6.2",
+    "synced_commit": "9558557c5c4816f38bd06176fbc324ba14bb3160",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@1.22.22",
+    "node_version": "24",
+    "script": "build"
+  }
+}
